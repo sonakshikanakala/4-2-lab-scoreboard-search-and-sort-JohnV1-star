@@ -7,6 +7,10 @@ int main() {
     int scores[DEFAULT_SCORE_COUNT] = {25, 10, 30, 15, 40};
     int target = 0;
 
+    if (!isValidSize(DEFAULT_SCORE_COUNT)) {
+        cout << "Invalid scoreboard size." << endl;
+        return 1;
+    }
     cout << "Scoreboard Analyzer" << endl;
     cout << endl;
 
